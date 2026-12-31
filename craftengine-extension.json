@@ -1,0 +1,16 @@
+{
+  "name": {
+    "en": "ModelEdit",
+    "zh-Hans": "ModelEdit"
+  },
+  "author": {
+    "en": "Star_Xun",
+    "zh-Hans": "Star_Xun"
+  },
+  "description": {
+    "en": "A CraftEngine furniture editor for in-game transforms and dyeing.",
+    "zh-Hans": "更灵动的 CraftEngine 家具编辑插件"
+  },
+  "icon": "assets/ModelEdit_Icon.webp",
+  "qq": "https://qm.qq.com/q/lwv2sixCjQ"
+}

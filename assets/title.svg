@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="62" viewBox="0 0 260 62" role="img" aria-labelledby="title desc">
+  <title id="title">ModelEdit</title>
+  <desc id="desc">更灵动的 CraftEngine 家具编辑插件</desc>
+  <style>
+    text { fill: #1f2328; }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #fff; }
+    }
+  </style>
+  <g text-anchor="middle" font-family="Segoe UI, Arial, Microsoft YaHei, PingFang SC, sans-serif">
+    <text x="130" y="32" font-size="26" font-weight="700" textLength="126" lengthAdjust="spacingAndGlyphs">ModelEdit</text>
+    <text x="130" y="56" font-size="15" textLength="243" lengthAdjust="spacingAndGlyphs">更灵动的 CraftEngine 家具编辑插件</text>
+  </g>
+</svg>
