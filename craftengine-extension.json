@@ -12,5 +12,6 @@
     "zh-Hans": "更灵动的 CraftEngine 家具编辑插件"
   },
   "icon": "assets/ModelEdit_Icon.webp",
+  "background": "assets/banner.png",
   "qq": "https://qm.qq.com/q/lwv2sixCjQ"
 }
